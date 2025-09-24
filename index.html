@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="veiwport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      span {
+        color: red;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <p>This is a test of precident</p>
+    <p>inline is <span style="color:green;">green</span>, embedded is <span style="color:red;">red</span>, external is <span style="color:blue;">blue</span></p>
+    <dl>
+      <dt>This one has all three style types:</dt>
+      <dd><span style="color:green;">words</span></dd>
+      <dt>This one has embedded and external:</dt>
+      <dd><span>words</span></dd>
+      <dt>This one has just external</dt>
+      <dd>words</dd>
+    </dl>
+
+    <p>this proves that the order that html decides which style to use in goes:</p>
+    <ol>
+      <li style="color:green;">inline</li>
+      <li style="color:red;">embedded</li>
+      <li style="color:blue;">external</li>
+    </ol>
+    <p>
+      which means if there's an inline style then it uses the inline style<br>
+      if there's not an inline style then it uses the embedded style<br>
+      if there's not an embedded style then it uses the external style<br>
+      if there's no style then it uses the browsers default
+    </p>
+  </body>
+</html>
